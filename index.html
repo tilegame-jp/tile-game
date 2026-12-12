@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
 <title>タイルゲーム</title>
@@ -16,7 +16,8 @@
     :root{ color-scheme:dark; --bg:#241d24; --surface:#332a33; --text:#f5ead9; --dim:#b8a894; --border:#4d3f4a; --accent:#e8543f; }
   }
   *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
-  html,body{margin:0; padding:0;}
+  html,body{margin:0; padding:0; touch-action:manipulation;}
+  button,.tile,#board,#tray,.overlay{touch-action:manipulation;}
   body{
     font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",system-ui,sans-serif;
     background:var(--bg); color:var(--text); user-select:none; -webkit-user-select:none;
